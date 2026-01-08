@@ -1,0 +1,254 @@
+.food-editor {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.editor-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.editor-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.add-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f5f5f5;
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+
+.add-form input,
+.add-form select {
+  flex: 1;
+  min-width: 150px;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.add-form button {
+  padding: 0.5rem 1.5rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-form button:hover {
+  background: #5568d3;
+}
+
+.food-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.food-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.food-info {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.food-info strong {
+  font-size: 1.1rem;
+  color: #333;
+  min-width: 150px;
+}
+
+.location {
+  background: #667eea;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.type {
+  background: #4ECDC4;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.food-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.food-actions button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.food-actions button:first-child {
+  background: #4ECDC4;
+  color: white;
+}
+
+.food-actions button:first-child:hover {
+  background: #3ab5ac;
+}
+
+.delete-button {
+  background: #FF6B6B;
+  color: white;
+}
+
+.delete-button:hover {
+  background: #ee5a5a;
+}
+
+.edit-form {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.edit-form input,
+.edit-form select {
+  flex: 1;
+  min-width: 150px;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.edit-actions button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.edit-actions button:first-child {
+  background: #4ECDC4;
+  color: white;
+}
+
+.edit-actions button:first-child:hover {
+  background: #3ab5ac;
+}
+
+.edit-actions button:last-child {
+  background: #95A5A6;
+  color: white;
+}
+
+.edit-actions button:last-child:hover {
+  background: #7f8c8d;
+}
+
+.add-button,
+.export-button,
+.import-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.add-button {
+  background: #4ECDC4;
+  color: white;
+}
+
+.add-button:hover {
+  background: #3ab5ac;
+}
+
+.export-button {
+  background: #45B7D1;
+  color: white;
+}
+
+.export-button:hover {
+  background: #3498db;
+}
+
+.import-button {
+  background: #95A5A6;
+  color: white;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.import-button:hover {
+  background: #7f8c8d;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #999;
+}
+
+@media (max-width: 600px) {
+  .food-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .food-actions {
+    width: 100%;
+  }
+
+  .food-actions button {
+    flex: 1;
+  }
+}
+

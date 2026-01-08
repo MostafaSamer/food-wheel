@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Primos",
+    "location": "Hegas",
+    "type": "Pizza"
+  },
+  {
+    "title": "Ibn El-Sham",
+    "location": "Rehab",
+    "type": "Soraian"
+  },
+  {
+    "title": "Bondok",
+    "location": "Tagm3",
+    "type": "Fried Chicken"
+  },
+  {
+    "title": "Taa Taa",
+    "location": "Tagm3",
+    "type": "Shrimp & Kebda"
+  },
+  {
+    "title": "7adr Moot",
+    "location": "Tagm3",
+    "type": "Mashawi"
+  },
+  {
+    "title": "Revira",
+    "location": "Madent Nasr",
+    "type": "Mashawi"
+  },
+  {
+    "title": "Nos Dasta",
+    "location": "Talabat",
+    "type": "Shawerma"
+  },
+  {
+    "title": "Dina's Farm",
+    "location": "Madent Nasr",
+    "type": "Feteer"
+  },
+  {
+    "title": "El Dahan",
+    "location": "Tagm3",
+    "type": "Mashawi"
+  }
+]
+
